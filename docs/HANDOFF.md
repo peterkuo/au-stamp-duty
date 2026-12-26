@@ -50,3 +50,11 @@ node C:\projects\webApp\webapp-kit\tools\concurrency-gate.mjs release-slot <slot
 ## 已知限制與下一步
 - 各州首購補貼與印花稅豁免附帶居住年限、公民／PR 身分、契約簽署日期等法定資格，且計算結果不含地政規費（Title/Mortgage registration fees）。
 - 待轉正（移除 `Beta`）前可補齊全 18 語系 UI 與 5 角色黑盒假人驗貨（Persona QA）。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T19:35:40.661Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/au-stamp-duty（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/au-stamp-duty/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs au-stamp-duty --sync --queue` 投遞至 `webApps` 待合批收錄。
